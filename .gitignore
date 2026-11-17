@@ -1,4 +1,7 @@
 /venv/
+/.venv/
+__pycache__/
+*.py[cod]
 /.idea/
 /.env
 /archive_receiver/db.sqlite3
